@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+llama-index-llms-openai
+llama-index-embeddings-huggingface
+llama-index-vector-stores-qdrant
+qdrant-client
+supabase
+python-dotenv
