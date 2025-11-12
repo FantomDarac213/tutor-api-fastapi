@@ -1,0 +1,12 @@
+# Entornos virtuales
+.venv/
+venv/
+*.venv
+
+# Archivos de Secretos
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
